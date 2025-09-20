@@ -1,0 +1,64 @@
+html{
+    background-color: rgb(32, 32, 133);
+}
+h1{
+    text-align: center;
+    color: white;
+    background-color: rgb(32, 32, 133);
+    /**border:2px solid rgb(135, 80, 187);**/
+
+}
+nav{
+    display: flex;
+    gap:0.5rem;
+    border:2px solid rgb(33, 141, 141);
+}
+a{
+    flex:1;
+    text-decoration: none;
+    /**border-right: 1px solid rgb(50, 68, 148);**/
+    padding:0.5rem;
+    text-align: center;
+    border:1px solid rgb(83, 94, 145);
+    height:20px ;
+    background-color: rgb(32, 32, 133);
+    color:white;
+    transition: all 0.5s ease-out;
+}
+a:hover,
+a:focus{
+    background-color: white;
+    color:rgb(33, 141, 141);
+    content:none;
+}
+.info{
+    display:inline-flex;
+    flex-direction: column;
+}
+.info1{
+    margin-top: 50px;
+    transition:all 0.5s ease-in;
+    width: 111.406px;
+}
+#mail:hover::before,
+#mail:focus::before{
+    content: "MAIL US HERE --> arsenis2008@gmail.com";
+    width:500px;
+}
+#mail::before{
+    content: "MAIL US HERE";
+}
+#mail::after{
+    position:absolute;
+    white-space: nowrap;
+    left:100%;
+    margin-left:10px;
+}
+#tel::before{
+    content: "CALL US HERE";
+}
+#tel:hover::before,
+#tel:focus::before{
+    content:"CALL US HERE --> +306955254085";
+    width:190px;
+}

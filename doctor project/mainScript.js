@@ -22,10 +22,11 @@ if(!(localStorage.getItem("name")==null)){
     localStorage.clear();
     setTimeout(()=>{
         link.innerHTML = `<p>Συνδέσου στον λογαριασμό σου,δεν έχεις λογαριασμό? κάνε εγγραφή!</p>
-        <a href="syndesh.html" class="link">ΣΥΝΔΕΣΗ</a>
-        <a href="Eggrafh.html" class="link">ΕΓΓΡΑΦΗ</a>`;
+        <a href="Connection.html" class="link">ΣΥΝΔΕΣΗ</a>
+        <a href="SignIn.html" class="link">ΕΓΓΡΑΦΗ</a>`;
         but.style.display = "none";
         but.style.backgroundColor = "#1E5D8A";
         but.style.color = "#e0e7ff";
         },1380);
+
         });

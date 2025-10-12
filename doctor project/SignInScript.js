@@ -32,7 +32,7 @@ form.addEventListener("submit",(e)=>{
         alert("Η επιβεβαίωση κωδικού πρέπει να έχει ίδια τιμή με τον κωδικό!");
     }
     else{
-        form.innerHTML = `<p>Επιτυχής Εγγραφή!Καλοσόρισες ${name} ${surname}</p> <a href = 'MainPage.html' class='navs' id='back'>Back</a>`;
+        form.innerHTML = `<p>Επιτυχής Εγγραφή!Καλοσόρισες ${name} ${surname}</p> <a href = 'index.html' class='navs' id='back'>Back</a>`;
         localStorage.setItem("name",name);
         localStorage.setItem("surname",surname);
         localStorage.setItem("email",email);

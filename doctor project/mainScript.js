@@ -28,5 +28,4 @@ if(!(localStorage.getItem("name")==null)){
         but.style.backgroundColor = "#1E5D8A";
         but.style.color = "#e0e7ff";
         },1380);
-
         });

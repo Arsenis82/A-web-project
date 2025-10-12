@@ -1,34 +1,40 @@
 html{
-    background-color: rgb(32, 32, 133);
+    background-color: #f4f8ff;
+    color:#023047;
 }
 h1{
     text-align: center;
-    color: white;
-    background-color: rgb(32, 32, 133);
-    /**border:2px solid rgb(135, 80, 187);**/
-
+    background-color: #f4f8ff;
+    color:#003366;
+    letter-spacing: 1px;
 }
 .nav{
     display: flex;
     gap:0.5rem;
-    border:2px solid rgb(33, 141, 141);
+    border:2px solid #3B82F6;
+    border-radius: 3px;
+    padding:10px 0;
+    background-color: #1e3a8a;
+    font-weight: bold;
 }
 .navs{
     flex:1;
     text-decoration: none;
-    /**border-right: 1px solid rgb(50, 68, 148);**/
     padding:0.5rem;
     text-align: center;
-    border:1px solid rgb(83, 94, 145);
+    color:#e0e7ff;
+    border:1px solid transparent;
     height:20px ;
-    background-color: rgb(32, 32, 133);
-    color:white;
-    transition: all 0.5s ease-out;
+    transition: all 0.3s ease-out;
 }
-a:hover,
-a:focus{
-    background-color: white;
-    color:rgb(33, 141, 141);
+.navs:hover,
+.navs:focus{
+    background-color: #3b82f6;
+    color:white;
+    border-color: #ffffff;
+}
+p{
+    color:#222;
 }
 .photo{
     width:300px;
@@ -44,18 +50,67 @@ a:focus{
 }
 .link{
     padding: 0.5rem;
-    background-color: cyan;
     transition:all 0.5s ease;
-    color:white;
+    color:#e0e7ff;
+    font-weight: bold;
     text-decoration: none;
     flex:0;
+    background-color: #1e3a8a;
+    border-top:3px solid #3b82f6;
+    border-radius: 6px;
 }
-.link:hover::before,
-.link:focus::before{
-    background-color: white;
-    color:cyan;
+.link:hover,
+.link:focus{
+    color:#ffffff;
+    background-color: #3b82f6;
 }
 h3{
     font-weight:900;
-    color:white;
+}
+.form{
+    background-color: #1e3a8a;
+    color:#e0e7ff;
+    border:2px solid #3b82f6;
+    margin:-250px auto;
+    padding:20px;
+    border-radius: 20px;
+    max-width: 350px;
+}
+.butt{
+    text-align: center;
+}
+.Gender::selection{
+    filter:blur(40%);
+}
+.gen{
+    font-weight: bold;
+}
+.welcomeText{
+    padding: 1.5rem;
+    background-color: #1e3a8a;
+    transition:all 0.5s ease;
+    color:#e0e7ff;
+    text-decoration: none;
+    text-size-adjust:auto;
+    flex:0;
+    border-radius: 8px;
+    border:2px solid #3b82f6;
+    margin:0;
+}
+#signOut{
+    padding: 0.5rem;
+    color:#e0e7ff;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #1E5D8A;
+    display: none;
+    margin-top:2px;
+    border:2px solid #3b82f6;
+    border-radius: 4px;
+}
+.eye{
+    position:absolute;
+    text-align: center;
+    padding-inline:3px;
+    padding-block: 0px;
 }
